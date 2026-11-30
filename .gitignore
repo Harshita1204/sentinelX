@@ -31,3 +31,6 @@ build/
 .pytest_cache/
 .coverage
 htmlcov/
+
+# Training data is committed; ad-hoc recordings are not
+ml/data/smoke*.csv

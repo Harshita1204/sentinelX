@@ -1,0 +1,60 @@
+# sentinelX demo lab — Docker only, safe on bare metal.
+# All firewall rules live inside the victim container's network namespace;
+# the host firewall is never touched.
+
+services:
+  victim:
+    image: nginx:alpine
+    container_name: sx-victim
+    networks:
+      net:
+        ipv4_address: 172.30.0.10
+
+  sentinel:
+    build:
+      context: .
+      dockerfile: firewall/Dockerfile
+    container_name: sx-sentinel
+    network_mode: "service:victim"     # sees + controls ONLY the victim's traffic
+    cap_add: [NET_ADMIN, NET_RAW]      # packet capture + nftables (no --privileged)
+    environment:
+      IFACE: eth0
+      DASHBOARD_URL: http://172.30.0.20:8080
+      BLOCK_TIMEOUT: "300"             # blocks auto-expire after 5 min
+      ALLOWLIST: 172.30.0.1,172.30.0.20 # docker gateway + dashboard: never blocked
+      MODEL_PATH: /models/sentinel_model.joblib
+      ML_CONFIDENCE: "0.7"             # classifier must be >=70% sure to block
+      ANOMALY_MIN_PKTS: "30"           # anomaly detector ignores tiny conversations
+      SCAN_PORTS: "15"                 # rule: >=15 ports in 2s (SYN scans only)
+      FLOOD_SYNS: "200"                # rule: >=200 SYNs in 2s
+    volumes:
+      - ./ml/models:/models:ro         # retrain without rebuilding the image
+    depends_on: [victim, dashboard]
+    restart: unless-stopped
+
+  dashboard:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: sx-dashboard
+    ports: ["127.0.0.1:${SENTINELX_PORT:-8080}:8080"]   # only reachable from this machine
+    networks:
+      net:
+        ipv4_address: 172.30.0.20
+
+  attacker:
+    build:
+      context: .
+      dockerfile: attacker/Dockerfile
+    container_name: sx-attacker
+    command: sleep infinity
+    networks:
+      net:
+        ipv4_address: 172.30.0.66
+
+networks:
+  net:
+    name: sentinel-net
+    ipam:
+      config:
+        - subnet: 172.30.0.0/24

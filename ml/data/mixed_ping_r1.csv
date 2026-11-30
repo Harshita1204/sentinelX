@@ -1,0 +1,16 @@
+label,group,pkts_in,bytes_in,mean_len_in,syn_in,syn_ratio,stealth_in,rst_in,ack_in,payload_in,udp_in,icmp_in,dports,pkts_out,synack_out,rst_out,icmp_unreach_out,handshake_ratio
+normal,mixed_ping_r1,9,654,72.67,1,0.1111,0,0,3,1,0,3,1,7,1,0,0,1.0
+normal,mixed_ping_r1,17,1224,72.0,2,0.1176,0,0,6,2,0,5,1,13,2,0,0,1.0
+normal,mixed_ping_r1,9,654,72.67,1,0.1111,0,0,3,1,0,3,1,7,1,0,0,1.0
+normal,mixed_ping_r1,10,738,73.8,1,0.1,0,0,3,1,0,4,1,8,1,0,0,1.0
+normal,mixed_ping_r1,18,1308,72.67,2,0.1111,0,0,6,2,0,6,1,14,2,0,0,1.0
+normal,mixed_ping_r1,16,1140,71.25,2,0.125,0,0,6,2,0,4,1,12,2,0,0,1.0
+normal,mixed_ping_r1,9,654,72.67,1,0.1111,0,0,3,1,0,3,1,7,1,0,0,1.0
+normal,mixed_ping_r1,11,822,74.73,1,0.0909,0,0,3,1,0,5,1,9,1,0,0,1.0
+normal,mixed_ping_r1,17,1224,72.0,2,0.1176,0,0,6,2,0,5,1,13,2,0,0,1.0
+normal,mixed_ping_r1,9,654,72.67,1,0.1111,0,0,3,1,0,3,1,7,1,0,0,1.0
+normal,mixed_ping_r1,10,738,73.8,1,0.1,0,0,3,1,0,4,1,8,1,0,0,1.0
+normal,mixed_ping_r1,18,1308,72.67,2,0.1111,0,0,6,2,0,6,1,14,2,0,0,1.0
+normal,mixed_ping_r1,16,1140,71.25,2,0.125,0,0,6,2,0,4,1,12,2,0,0,1.0
+normal,mixed_ping_r1,9,654,72.67,1,0.1111,0,0,3,1,0,3,1,7,1,0,0,1.0
+normal,mixed_ping_r1,2,168,84.0,0,0.0,0,0,0,0,0,2,0,2,0,0,0,0.0

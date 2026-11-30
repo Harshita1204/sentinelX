@@ -1,0 +1,16 @@
+label,group,pkts_in,bytes_in,mean_len_in,syn_in,syn_ratio,stealth_in,rst_in,ack_in,payload_in,udp_in,icmp_in,dports,pkts_out,synack_out,rst_out,icmp_unreach_out,handshake_ratio
+port_scan,syn_slow_r1,5,220,44.0,5,1.0,0,0,0,0,0,0,5,5,0,5,0,0.0
+port_scan,syn_slow_r1,16,700,43.75,15,0.9375,0,1,0,0,0,0,15,15,1,14,0,0.0
+port_scan,syn_slow_r1,21,920,43.81,20,0.9524,0,1,0,0,0,0,20,20,1,19,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0
+port_scan,syn_slow_r1,20,880,44.0,20,1.0,0,0,0,0,0,0,20,20,0,20,0,0.0

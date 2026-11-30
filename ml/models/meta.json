@@ -1,0 +1,14 @@
+{
+  "trained_at": "2026-11-30 15:32",
+  "rows": 412,
+  "scenarios": 28,
+  "classes": [
+    "normal",
+    "port_scan",
+    "syn_flood"
+  ],
+  "cv_macro_f1": 0.935,
+  "cv_accuracy": 0.961,
+  "iso_threshold": -0.10572253981451893,
+  "iso_flags_known_attacks": 1.0
+}
