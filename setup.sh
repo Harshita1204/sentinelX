@@ -9,6 +9,8 @@
 #   ./setup.sh train         retrain the ML model from ml/data (seconds)
 #   ./setup.sh retrain       re-record training data in the lab (~12 min) + train
 #   ./setup.sh stop          stop and remove everything
+
+
 set -euo pipefail
 cd "$(dirname "$0")"
 
